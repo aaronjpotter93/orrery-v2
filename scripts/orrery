@@ -1,0 +1,9 @@
+#!/bin/bash
+# Launcher for the Orrery application
+
+# The absolute path to your project directory
+PROJECT_DIR="/home/aaron/Repos/github.com/Orrery"
+
+# Activate the virtual environment and run the script
+source "${PROJECT_DIR}/venv/bin/activate"
+python3 "${PROJECT_DIR}/orrery.py" "$@"
